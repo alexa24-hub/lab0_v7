@@ -1,4 +1,4 @@
-# Лабораторная работа №0 по дисциплине "Компьютерная графика"
+# Лабораторная работа №0
 
 ![Version](https://img.shields.io/badge/version-1.0-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
