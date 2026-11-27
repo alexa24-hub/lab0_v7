@@ -1,7 +1,6 @@
 # Лабораторная работа №0 по дисциплине "Компьютерная графика"
 
 ![Version](https://img.shields.io/badge/version-1.0-blue)
-![Build](https://img.shields.io/badge/build-passing-brightgreen)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 Программа реализует вывод динамически изменяющегося изображения в консоли с использованием ASCII-графики (Вариант 7).
